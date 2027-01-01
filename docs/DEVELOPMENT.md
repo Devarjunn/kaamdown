@@ -42,7 +42,7 @@ Use Deno 2.9.10. Run from the project root. The first dependency fetch needs net
 
 ```sh
 deno check --frozen --config supabase/functions/kaamdown-v3/deno.json supabase/functions/kaamdown-v3/index.ts tool/qa/edge_loopback.ts
-deno test --frozen --config supabase/functions/kaamdown-v3/deno.json supabase/functions/kaamdown-v3
+deno test --frozen --config supabase/functions/kaamdown-v3/deno.json supabase/functions/kaamdown-v3 tool/qa/pico_provider_test.ts
 ```
 
 Example change — add a synthetic negated command in [the regression suite](../supabase/functions/kaamdown-v3/review_regression_test.ts), supply a deliberately misleading provider reply and assert that no change or deletion guidance appears. Check the equivalent [Flutter review](../test/pico_review_test.dart) too. Keep deployment separate from testing.
