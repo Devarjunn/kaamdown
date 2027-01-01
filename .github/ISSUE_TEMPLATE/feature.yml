@@ -1,0 +1,22 @@
+name: Suggest an improvement
+description: Describe a planning task that could be easier.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to do?
+      description: Give a fictional example. Leave out real names, private prompts and account information.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good outcome look like?
+      description: Mention any relevant offline, language, accessibility or privacy concerns.
+    validations:
+      required: true
+  - type: textarea
+    id: workarounds
+    attributes:
+      label: What have you tried?

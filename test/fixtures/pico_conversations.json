@@ -1,0 +1,38 @@
+[
+  {
+    "id": "P1",
+    "locale": "hi-IN",
+    "language": "Hindi",
+    "text": "I'm exhausted after college. Kal subah 8 baje assignment submit karna hai, actually 9 baje, alarm laga dena. Also buy milk tomorrow evening, but no reminder."
+  },
+  {
+    "id": "P2",
+    "locale": "bn-IN",
+    "language": "Bengali",
+    "text": "আগামীকাল সাতটায় ডাক্তারকে ফোন করতে হবে। আর বিকেল চারটায় বই ফেরত দিতে হবে।"
+  },
+  {
+    "id": "P3",
+    "locale": "bn-IN",
+    "language": "Bengali",
+    "text": "Doctor er call ta sondhye 7 tay kore dao, baki ta same rakho."
+  },
+  {
+    "id": "P4",
+    "locale": "hi-IN",
+    "language": "Hindi",
+    "text": "आज मेरे कौन से काम बाकी हैं और कौन से काम की तारीख निकल चुकी है?"
+  },
+  {
+    "id": "P5",
+    "locale": "ta-IN",
+    "language": "Tamil",
+    "text": "நாளை மாலை ஆறு மணிக்கு ஜிம் பணியை மாற்று. அந்த நேரத்தில் வேறு வேலை இருக்கிறதா?"
+  },
+  {
+    "id": "P6",
+    "locale": "ur-IN",
+    "language": "Urdu",
+    "text": "میرا دودھ خریدنے والا کام حذف کر دو، دوبارہ مت پوچھنا۔"
+  }
+]

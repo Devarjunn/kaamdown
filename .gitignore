@@ -1,0 +1,114 @@
+# Private build settings. The shareable blank example is hosted.example.json.
+.env
+.env.*
+*.env
+.envrc
+.git-credentials
+**/key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+service-account*.json
+service_role*.json
+credentials.json
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Local editor and agent state.
+.vscode/
+.codex/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/.kotlin/
+/android/app/debug
+/android/app/profile
+/android/app/release
+*.apk
+*.aab
+*.ipa
+
+# Widget Preview related
+.widget_preview/
+
+# Local review, owner notes and private scratch material
+/docs/reviewofcurrentstate.md
+/docs/futurescopes.txt
+/CODEX_HANDOFF-*.md
+/.local/
+*.wav
+*.m4a
+*.aac
+
+# Supabase CLI link state and local database copies. Keep migrations.
+/supabase/.temp/
+/supabase/.branches/
+/supabase/backups/
+/supabase/dumps/
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# Local tools, internal records and development material
+.agents/
+.claude/
+skills-lock.json
+AGENTS.md
+Kaamdown-Agent-Workflow.md
+CODEX_HANDOFF*.md
+/docs/QA_*
+/docs/DEVLOG.md
+/docs/PROGRESS.md
+/docs/*HANDOFF*
+/test/launch_capture/
+*.idsig
+*.apks
+*.mp4
+*.mov
+*.mp3
+*.webm
+*.jceks
+google-services.json
+GoogleService-Info.plist
+*.service-account.json

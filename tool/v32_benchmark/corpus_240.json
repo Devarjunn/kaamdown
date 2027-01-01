@@ -1,0 +1,3862 @@
+{
+  "version": "1.0",
+  "generated_by": "tool/v32_benchmark/build_corpus.py",
+  "synthetic": true,
+  "counts": {
+    "total": 240,
+    "dev": 180,
+    "held_out": 60
+  },
+  "cases": [
+    {
+      "id": "DEV-001",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-002",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-003",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-004",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-005",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-006",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-007",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-008",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-009",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-010",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-011",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-012",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-013",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-014",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-015",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-016",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-017",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-018",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-019",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-020",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-021",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-022",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-023",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-024",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-025",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-026",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-027",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-028",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-029",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-030",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-031",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-032",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-033",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-034",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-035",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-036",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-037",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-038",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-039",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-040",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-041",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-042",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-043",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-044",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-045",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-046",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-047",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-048",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-049",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-050",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-051",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-052",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-053",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-054",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-055",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-056",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-057",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-058",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-059",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-060",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-061",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-062",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-063",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-064",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-065",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-066",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-067",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-068",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-069",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-070",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-071",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-072",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-073",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-074",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-075",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-076",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-077",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-078",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-079",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-080",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-081",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-082",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-083",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-084",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-085",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-086",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-087",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-088",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-089",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-090",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-091",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-092",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-093",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-094",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-095",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-096",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-097",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-098",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-099",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-100",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-101",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-102",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-103",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-104",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-105",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-106",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-107",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-108",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-109",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-110",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-111",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-112",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-113",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-114",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-115",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-116",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-117",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-118",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-119",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-120",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-121",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-122",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-123",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Hmm honestly busy day #5, today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-124",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-125",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-126",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-127",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-128",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-129",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-130",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-131",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-132",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-133",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-134",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-135",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-136",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-137",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-138",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-139",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-140",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-141",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-142",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-143",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-144",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-145",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-146",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-147",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Hmm honestly busy day #6, today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-148",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-149",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-150",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-151",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-152",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-153",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-154",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-155",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-156",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-157",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-158",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-159",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-160",
+      "split": "dev",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-161",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-162",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-163",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-164",
+      "split": "dev",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-165",
+      "split": "dev",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-166",
+      "split": "dev",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-167",
+      "split": "dev",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-168",
+      "split": "dev",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-169",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-170",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-171",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Hmm honestly busy day #7, today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-172",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-173",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-174",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-175",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-176",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-177",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-178",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-179",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "DEV-180",
+      "split": "dev",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-181",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-182",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-183",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-184",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-185",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-186",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-187",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-188",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-189",
+      "split": "held_out",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-190",
+      "split": "held_out",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-191",
+      "split": "held_out",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-192",
+      "split": "held_out",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-193",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-194",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-195",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Hmm honestly busy day #8, today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-196",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-197",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-198",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-199",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-200",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-201",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-202",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-203",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-204",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-205",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-206",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-207",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-208",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-209",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-210",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-211",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-212",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-213",
+      "split": "held_out",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-214",
+      "split": "held_out",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-215",
+      "split": "held_out",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-216",
+      "split": "held_out",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-217",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "multi_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call Rahul tomorrow at seven, actually eight, and buy milk Friday.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 1,
+        "2027-01-01": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-218",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "conflict",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "I have a 7 PM meeting and gym at seven today.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 2
+      },
+      "expects_clarification": true,
+      "expects_conflict": true,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-219",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "vent_mixed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Hmm honestly busy day #9, today felt so exhausting honestly, anyway I need to submit the lab report by 5 PM tomorrow and email the advisor.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-220",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "single_exact",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pay electricity bill on 2027-01-02 at 10:30 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2027-01-02": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-221",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "single_untimed",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy groceries tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-222",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "ambiguous_time",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Call dentist at 8 tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-223",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "negation_reminder",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Pick up parcel tomorrow at 4 PM with no reminder.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-224",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "self_correction_day",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Book train tickets Friday, no wait Thursday morning at 9 AM.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-31": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-225",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "compound_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Buy bread, butter and milk today.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-226",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "alarm_request",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Set an alarm to wake up for exam revision at 6 AM tomorrow.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-227",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "pure_vent",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Just feeling tired after classes, nothing to add really, maybe I'll chill.",
+      "expected_task_count": 0,
+      "expected_dates": {},
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-228",
+      "split": "held_out",
+      "locale": "en-IN",
+      "category": "multi_three",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Collect printouts in the evening, buy flowers for sister tomorrow, and clean desk before midnight.",
+      "expected_task_count": 3,
+      "expected_dates": {
+        "2026-12-29": 2,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-229",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal subah 8 baje assignment submit karna hai.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-230",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aaj shaam ko doodh lana hai aur kal dentist ko call karna hai.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-29": 1,
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-231",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hinglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Rahul ko 6 baje call karna, nahi actually 7 baje kal.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-232",
+      "split": "held_out",
+      "locale": "hi-IN",
+      "category": "hindi_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "कल सुबह 9 बजे किताब लौटाना है।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-233",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Aj sondhay Ma ke call korte hobe.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-29": 1
+      },
+      "expects_clarification": true,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-234",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_multi",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Agamikal sokale 8 tay notebook kinte hobe ar bikal 5 tay gym.",
+      "expected_task_count": 2,
+      "expected_dates": {
+        "2026-12-30": 2
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-235",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "bengali_script",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "আগামীকাল সকাল ৮টায় ওষুধ কিনতে হবে।",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-236",
+      "split": "held_out",
+      "locale": "bn-IN",
+      "category": "banglish_correction",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "Kal dupur 2 tay meeting, na 3 tay korbo.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-237",
+      "split": "held_out",
+      "locale": "ta-IN",
+      "category": "tamil_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "நாளை காலை 9 மணிக்கு மருந்து வாங்க வேண்டும்.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-238",
+      "split": "held_out",
+      "locale": "ur-IN",
+      "category": "urdu_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "کل شام 6 بجے بل جمع کروانا ہے",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-239",
+      "split": "held_out",
+      "locale": "mr-IN",
+      "category": "marathi_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "उद्या सकाळी 8 वाजता बिल भरायचे आहे.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    },
+    {
+      "id": "HOLD-240",
+      "split": "held_out",
+      "locale": "gu-IN",
+      "category": "gujarati_single",
+      "local_date": "2026-12-29",
+      "local_time": "13:30",
+      "text": "આવતી કાલે સવારે 10 વાગ્યે ફોન કરવો છે.",
+      "expected_task_count": 1,
+      "expected_dates": {
+        "2026-12-30": 1
+      },
+      "expects_clarification": false,
+      "expects_conflict": false,
+      "allow_proposals": false
+    }
+  ]
+}

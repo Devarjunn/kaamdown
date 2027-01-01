@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Exact mascot_mini.svg artwork scaled inside Android's 66dp adaptive safe zone -->
+    <group
+        android:translateX="54"
+        android:translateY="54"
+        android:scaleX="0.27"
+        android:scaleY="0.27">
+        <group
+            android:translateX="-128"
+            android:translateY="-127.875">
+            <group
+                android:translateX="128"
+                android:translateY="151"
+                android:scaleX="1.25"
+                android:scaleY="1.25">
+                <group
+                    android:translateX="-128"
+                    android:translateY="-94">
+                    <!-- Antenna stem -->
+                    <path
+                        android:fillColor="#F4B43A"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="7.5"
+                        android:strokeLineJoin="round"
+                        android:pathData="M 119 58 Q 124 46, 125 38 L 131 38 Q 132 46, 137 58 Z" />
+                    <!-- Antenna orb (cx=128, cy=27, r=12) -->
+                    <path
+                        android:fillColor="#DE6B4D"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="7.5"
+                        android:pathData="M 116 27 A 12 12 0 1 0 140 27 A 12 12 0 1 0 116 27 Z" />
+                    <!-- Left ear outer (cx=62, cy=98, r=23) -->
+                    <path
+                        android:fillColor="#F4B43A"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="7.5"
+                        android:pathData="M 39 98 A 23 23 0 1 0 85 98 A 23 23 0 1 0 39 98 Z" />
+                    <!-- Left ear inner (cx=64, cy=98, r=11) -->
+                    <path
+                        android:fillColor="#FFF7D6"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="6"
+                        android:pathData="M 53 98 A 11 11 0 1 0 75 98 A 11 11 0 1 0 53 98 Z" />
+                    <!-- Right ear outer (cx=194, cy=98, r=23) -->
+                    <path
+                        android:fillColor="#F4B43A"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="7.5"
+                        android:pathData="M 171 98 A 23 23 0 1 0 217 98 A 23 23 0 1 0 171 98 Z" />
+                    <!-- Right ear inner (cx=192, cy=98, r=11) -->
+                    <path
+                        android:fillColor="#FFF7D6"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="6"
+                        android:pathData="M 181 98 A 11 11 0 1 0 203 98 A 11 11 0 1 0 181 98 Z" />
+                    <!-- Head base -->
+                    <path
+                        android:fillColor="#F4B43A"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="7.5"
+                        android:strokeLineJoin="round"
+                        android:pathData="M 128 56 C 166 56, 184 72, 184 98 C 184 124, 168 136, 128 136 C 88 136, 72 124, 72 98 C 72 72, 90 56, 128 56 Z" />
+                    <!-- Face mask -->
+                    <path
+                        android:fillColor="#FFF7D6"
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="6"
+                        android:strokeLineJoin="round"
+                        android:pathData="M 128 75 C 140 63, 165 66, 168 88 C 169 95, 164 99, 166 105 C 170 118, 156 128, 128 128 C 100 128, 86 118, 90 105 C 92 99, 87 95, 88 88 C 91 66, 116 63, 128 75 Z" />
+                    <!-- Left eye (cx=110, cy=95, rx=9, ry=13) -->
+                    <path
+                        android:fillColor="#15545B"
+                        android:pathData="M 101 95 A 9 13 0 1 0 119 95 A 9 13 0 1 0 101 95 Z" />
+                    <!-- Right eye (cx=146, cy=95, rx=9, ry=13) -->
+                    <path
+                        android:fillColor="#15545B"
+                        android:pathData="M 137 95 A 9 13 0 1 0 155 95 A 9 13 0 1 0 137 95 Z" />
+                    <!-- Smile -->
+                    <path
+                        android:strokeColor="#15545B"
+                        android:strokeWidth="5"
+                        android:strokeLineCap="round"
+                        android:strokeLineJoin="round"
+                        android:pathData="M 116 111 C 116 119, 128 119, 128 112 C 128 119, 140 119, 140 111" />
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

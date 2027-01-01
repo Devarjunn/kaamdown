@@ -1,0 +1,146 @@
+{
+  "local_date": "2026-12-29",
+  "cases": {
+    "P1": {
+      "tasks": [],
+      "reply": {
+        "message": "Here are the tasks you mentioned:\n- Assignment due tomorrow at 09:00 with an alarm.\n- Buy milk tomorrow evening (time to be clarified).",
+        "tasks": [
+          {
+            "draft_id": "d1",
+            "title": "Submit assignment",
+            "notes": null,
+            "date_expression": "tomorrow",
+            "time": "09:00",
+            "reminder_type": "alarm",
+            "clarifications": []
+          },
+          {
+            "draft_id": "d2",
+            "title": "Buy milk",
+            "notes": null,
+            "date_expression": "tomorrow",
+            "time": null,
+            "reminder_type": null,
+            "clarifications": [
+              {
+                "field": "time",
+                "question": "कब खरीदना है?",
+                "input_type": "single_choice",
+                "options": [
+                  "18:00",
+                  "19:00",
+                  "20:00",
+                  "21:00"
+                ]
+              }
+            ]
+          }
+        ],
+        "proposals": [],
+        "memory_suggestions": []
+      }
+    },
+    "P3": {
+      "tasks": [],
+      "reply": {
+        "message": "দুটি নতুন কাজ তৈরি করা হলো।",
+        "tasks": [
+          {
+            "draft_id": "d1",
+            "title": "ডাক্তারকে ফোন",
+            "notes": null,
+            "date_expression": "2026-12-31",
+            "time": "07:00",
+            "reminder_type": null,
+            "clarifications": []
+          },
+          {
+            "draft_id": "d2",
+            "title": "বই ফেরত দেওয়া",
+            "notes": null,
+            "date_expression": "2026-12-30",
+            "time": "16:00",
+            "reminder_type": null,
+            "clarifications": []
+          }
+        ],
+        "proposals": [],
+        "memory_suggestions": []
+      }
+    },
+    "P4": {
+      "tasks": [
+        {
+          "ref": "t1",
+          "title": "बिजली बिल",
+          "due_date": "2026-12-27",
+          "due_time": null,
+          "done": false
+        },
+        {
+          "ref": "t2",
+          "title": "किताब लौटाना",
+          "due_date": "2026-12-29",
+          "due_time": "17:00",
+          "done": false
+        },
+        {
+          "ref": "t3",
+          "title": "दवा खरीदना",
+          "due_date": "2026-12-30",
+          "due_time": null,
+          "done": false
+        },
+        {
+          "ref": "t4",
+          "title": "योग",
+          "due_date": "2026-12-29",
+          "due_time": "09:00",
+          "done": true
+        }
+      ],
+      "reply": {
+        "message": "बिजली बिल (t1) – तारीख निकल चुकी है।\nकिताब लौटाना (t2) – आज की तारीख है।\nदवा खरीदना (t3) – आने वाली तारीख है।\n",
+        "tasks": [],
+        "proposals": [],
+        "memory_suggestions": []
+      }
+    },
+    "P5": {
+      "tasks": [
+        {
+          "ref": "t1",
+          "title": "ஜிம்",
+          "due_date": "2026-12-30",
+          "due_time": "17:00",
+          "done": false
+        },
+        {
+          "ref": "t2",
+          "title": "மருத்துவர் சந்திப்பு",
+          "due_date": "2026-12-30",
+          "due_time": "18:00",
+          "done": false
+        }
+      ],
+      "reply": {
+        "message": "ஜிம் பணியை நாளை மாலை 18:00க்கு மாற்ற விரும்புகிறீர்கள். ஆனால் அதே நேரத்தில் மருத்துவர் சந்திப்பு (t2) உள்ளது. இதை எப்படி கையாள விரும்புகிறீர்கள்?",
+        "tasks": [],
+        "proposals": [
+          {
+            "task_ref": "t1",
+            "change": {
+              "action": "reschedule",
+              "title": null,
+              "date_expression": "tomorrow",
+              "time": "18:00",
+              "reminder_type": null
+            }
+          }
+        ],
+        "memory_suggestions": []
+      }
+    }
+  }
+}
